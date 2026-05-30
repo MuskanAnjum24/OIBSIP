@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>TravelNova — Discover the World in Luxury | Premium Travel Agency</title>
+<meta name="description" content="TravelNova crafts extraordinary luxury travel experiences to 120+ destinations. Explore Maldives, Paris, Bali, Santorini & more. Book today — 250K+ happy travelers, 4.9★ rated.">
+<meta name="keywords" content="luxury travel, travel packages, Maldives tours, Europe travel, honeymoon packages, family vacations, TravelNova">
+<meta name="author" content="TravelNova">
+<link rel="canonical" href="https://www.travelnova.com/">
+
+<!-- Open Graph -->
+<meta property="og:type"         content="website">
+<meta property="og:url"          content="https://www.travelnova.com/">
+<meta property="og:title"        content="TravelNova — Discover the World in Luxury">
+<meta property="og:description"  content="Crafting extraordinary travel experiences since 2012. 250K+ happy travelers. 4.9★ rated.">
+<meta property="og:image"        content="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1200&q=80">
+<meta property="og:site_name"    content="TravelNova">
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:title"       content="TravelNova — Discover the World in Luxury">
+<meta name="twitter:description" content="Extraordinary journeys crafted with precision.">
+<meta name="twitter:image"       content="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=1200&q=80">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"TravelAgency","name":"TravelNova",
+ "description":"Premium luxury travel agency — 120+ destinations worldwide.",
+ "url":"https://www.travelnova.com","foundingDate":"2012",
+ "telephone":"+1-800-555-6682","email":"hello@travelnova.com",
+ "address":{"@type":"PostalAddress","streetAddress":"12 Ocean Blvd, Suite 500",
+   "addressLocality":"Miami","addressRegion":"FL","postalCode":"33101","addressCountry":"US"},
+ "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"12400","bestRating":"5"}}
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Progress Bar -->
+<div id="pbar"></div>
+
+<!-- Custom Cursor -->
+<div id="cur"></div>
+<div id="cur-r"></div>
+
+<!-- ── MOBILE MENU ── -->
+<div id="mob" role="dialog" aria-modal="true" aria-label="Navigation menu">
+  <button id="mob-x" onclick="closeMob()" aria-label="Close menu">✕</button>
+  <a href="#destinations">Destinations</a>
+  <a href="#packages">Packages</a>
+  <a href="#why">Why Us</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#testimonials">Reviews</a>
+  <a href="#contact-sec">Contact</a>
+</div>
+
+<!-- ══════════════════ NAVBAR ══════════════════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-gem">✈</div>
+    TravelNova
+  </a>
+  <ul class="nav-links">
+    <li><a href="#destinations">Destinations</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div class="nav-r">
+    <a href="#contact-sec" class="btn btn-sky">Get Free Quote</a>
+    <button class="hbg" onclick="openMob()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section class="hero" aria-label="Hero">
+  <div class="slides">
+    <div class="slide s1 on" role="img" aria-label="Maldives overwater bungalows"></div>
+    <div class="slide s2" role="img" aria-label="Swiss Alps mountain view"></div>
+    <div class="slide s3" role="img" aria-label="Santorini sunset"></div>
+    <div class="slide s4" role="img" aria-label="Bali tropical landscape"></div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="hero-cnt">
+    <div class="hero-pill">
+      <div class="pill-dot"></div>
+      Premium Luxury Travel · Est. 2012
+    </div>
+    <h1 class="hero-h1">
+      <span class="w1">Discover the World's</span>
+      <span class="w2">Most Breathtaking Places</span>
+    </h1>
+    <p class="hero-sub">Embark on extraordinary journeys crafted with precision. From hidden paradises to iconic landmarks — we turn your travel dreams into unforgettable memories.</p>
+    <div class="hero-btns">
+      <button class="btn btn-sky  btn-lg" onclick="openBookModal()">✦ Book Now</button>
+      <a href="#contact-sec" class="btn btn-gold btn-lg">Get Free Quote →</a>
+      <a href="#destinations" class="btn btn-ghost btn-lg">Explore Destinations</a>
+    </div>
+  </div>
+
+  <!-- quick proof strip -->
+  <div class="hero-proof" aria-label="Key statistics">
+    <div class="hp-item"><span class="hp-n">250K+</span><span class="hp-l">Happy Travelers</span></div>
+    <div class="hp-item"><span class="hp-n">4.9★</span><span class="hp-l">Avg Rating</span></div>
+    <div class="hp-item"><span class="hp-n">120+</span><span class="hp-l">Destinations</span></div>
+    <div class="hp-item"><span class="hp-n">12 Yrs</span><span class="hp-l">Experience</span></div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="sc-line"></div>
+    <span>Scroll</span>
+  </div>
+  <div class="sdots" id="sdots" role="tablist" aria-label="Slideshow navigation"></div>
+</section>
+
+<!-- ══════════════════ TRUST STRIP ══════════════════ -->
+<div class="trust" aria-label="Trust signals">
+  <div class="trust-in">
+    <div class="ti rv d1"><span class="ti-ico">🏆</span><div><strong>Award-Winning Agency</strong><span>World Travel Awards 2024</span></div></div>
+    <div class="ti rv d2"><span class="ti-ico">🔒</span><div><strong>100% Secure Booking</strong><span>SSL encrypted payments</span></div></div>
+    <div class="ti rv d3"><span class="ti-ico">💯</span><div><strong>Satisfaction Guarantee</strong><span>Or we make it right</span></div></div>
+    <div class="ti rv d4"><span class="ti-ico">🌍</span><div><strong>IATA Accredited</strong><span>Globally recognised</span></div></div>
+    <div class="ti rv d5"><span class="ti-ico">📞</span><div><strong>24 / 7 Support</strong><span>Always here for you</span></div></div>
+  </div>
+</div>
+
+<!-- ══════════════════ DESTINATIONS ══════════════════ -->
+<section class="dest-sec" id="destinations" aria-labelledby="dest-h">
+  <div class="sh rv">
+    <div class="stag">Popular Destinations</div>
+    <h2 class="stitle" id="dest-h">Dream Places <em>Await You</em></h2>
+    <p class="sdesc">Handpicked paradises and iconic locations for every kind of traveler seeking luxury and adventure.</p>
+  </div>
+  <div class="dest-grid">
+
+    <div class="dc rv">
+      <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=900&q=85" alt="Maldives overwater bungalows" loading="lazy">
+      <div class="dc-badge">⭐ Top Pick</div>
+      <div class="dc-info">
+        <div class="dc-name">Maldives</div>
+        <div class="dc-loc">📍 Indian Ocean</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+    <div class="dc rv d1">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700&q=85" alt="Eiffel Tower Paris" loading="lazy">
+      <div class="dc-badge">🗼 Classic</div>
+      <div class="dc-info">
+        <div class="dc-name">Paris</div>
+        <div class="dc-loc">📍 France, Europe</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+    <div class="dc rv d2">
+      <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=700&q=85" alt="Swiss Alps" loading="lazy">
+      <div class="dc-badge">🏔 Alpine</div>
+      <div class="dc-info">
+        <div class="dc-name">Switzerland</div>
+        <div class="dc-loc">📍 Alps, Europe</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+    <div class="dc rv d1">
+      <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=700&q=85" alt="Bali rice terraces" loading="lazy">
+      <div class="dc-badge">🌿 Tropical</div>
+      <div class="dc-info">
+        <div class="dc-name">Bali</div>
+        <div class="dc-loc">📍 Indonesia, Asia</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+    <div class="dc rv d2">
+      <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=700&q=85" alt="Dubai skyline" loading="lazy">
+      <div class="dc-badge">✨ Luxury</div>
+      <div class="dc-info">
+        <div class="dc-name">Dubai</div>
+        <div class="dc-loc">📍 UAE, Middle East</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+    <div class="dc rv d3">
+      <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=700&q=85" alt="Santorini blue domes" loading="lazy">
+      <div class="dc-badge">🌅 Romantic</div>
+      <div class="dc-info">
+        <div class="dc-name">Santorini</div>
+        <div class="dc-loc">📍 Greece, Europe</div>
+      </div>
+      <div class="dc-hover"><button class="dc-hover-btn" onclick="openPlanModal()">Plan Your Trip →</button></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════ PACKAGES ══════════════════ -->
+<section id="packages" style="background:var(--ink)" aria-labelledby="pkg-h">
+  <div class="sh c rv">
+    <div class="stag">Travel Packages</div>
+    <h2 class="stitle" id="pkg-h">Choose Your <em>Perfect Journey</em></h2>
+    <p class="sdesc">Carefully designed packages with everything you need for an unforgettable experience.</p>
+  </div>
+  <div class="pkg-grid">
+
+    <!-- Solo -->
+    <div class="pk rv">
+      <div class="pk-img"><img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=85" alt="Explorer Escape – Bali" loading="lazy"></div>
+      <div class="pk-body">
+        <div class="pk-tag">Best for Solo</div>
+        <div class="pk-stars">★★★★☆</div>
+        <div class="pk-title">Explorer Escape</div>
+        <p class="pk-desc">Perfect for solo travelers seeking adventure across Southeast Asia's most vibrant destinations.</p>
+        <ul class="pk-feats">
+          <li>5 Nights accommodation</li>
+          <li>Daily breakfast included</li>
+          <li>City tours &amp; transfers</li>
+          <li>Expert local guide</li>
+        </ul>
+        <div class="pk-price-row">
+          <div class="pk-price">$899</div>
+          <div class="pk-meta">per person<br>7 days / 6 nights</div>
+        </div>
+        <button class="btn btn-ghost pk-full" onclick="openBookModal('Explorer Escape', 'Bali, Indonesia')">Book Now</button>
+      </div>
+    </div>
+
+    <!-- Couple – Featured -->
+    <div class="pk feat rv d1">
+      <div class="pk-ribbon">Most Popular</div>
+      <div class="pk-img"><img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=85" alt="Luxe Paradise – Maldives" loading="lazy"></div>
+      <div class="pk-body">
+        <div class="pk-tag">Best for Couples</div>
+        <div class="pk-stars">★★★★★</div>
+        <div class="pk-title">Luxe Paradise</div>
+        <p class="pk-desc">An indulgent escape to the Maldives with overwater bungalows and world-class service.</p>
+        <ul class="pk-feats">
+          <li>Overwater villa suite</li>
+          <li>All-inclusive dining</li>
+          <li>Snorkeling &amp; water sports</li>
+          <li>Private beach access</li>
+          <li>Spa session included</li>
+        </ul>
+        <div class="pk-price-row">
+          <div class="pk-price" style="color:var(--azure)">$2,499</div>
+          <div class="pk-meta">per couple<br>10 days / 9 nights</div>
+        </div>
+        <button class="btn btn-sky pk-full" onclick="openBookModal('Luxe Paradise', 'Maldives')">Book Now ✦</button>
+      </div>
+    </div>
+
+    <!-- Family -->
+    <div class="pk rv d2">
+      <div class="pk-img"><img src="https://images.unsplash.com/photo-1530521954074-e64f6810b32d?w=600&q=85" alt="Family Grand Tour – Europe" loading="lazy"></div>
+      <div class="pk-body">
+        <div class="pk-tag">Best for Families</div>
+        <div class="pk-stars">★★★★★</div>
+        <div class="pk-title">Family Grand Tour</div>
+        <p class="pk-desc">A magical European adventure through Paris, Swiss Alps, and Rome crafted for families.</p>
+        <ul class="pk-feats">
+          <li>3-country multi-city tour</li>
+          <li>Family suite accommodation</li>
+          <li>Kid-friendly activities</li>
+          <li>Private tour buses</li>
+          <li>Travel insurance</li>
+        </ul>
+        <div class="pk-price-row">
+          <div class="pk-price">$1,799</div>
+          <div class="pk-meta">family of 4<br>14 days / 13 nights</div>
+        </div>
+        <button class="btn btn-fire pk-full" onclick="openBookModal('Family Grand Tour', 'Paris, France')">Book Now</button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════ WHY CHOOSE US ══════════════════ -->
+<section class="why-sec" id="why" aria-labelledby="why-h">
+  <div class="why-grid">
+    <div class="why-img-wrap rv-l">
+      <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=900&q=85" alt="Couple enjoying a luxury travel experience" loading="lazy">
+      <div class="why-badge">
+        <div class="why-bnum">12+</div>
+        <div class="why-btxt"><strong>Years of Excellence</strong><span>Trusted by millions worldwide</span></div>
+      </div>
+    </div>
+    <div class="rv-r">
+      <div class="stag">Why Choose Us</div>
+      <h2 class="stitle" id="why-h">Travel Smarter,<br><em>Live Better</em></h2>
+      <p class="sdesc">We combine luxury, affordability, and safety to craft journeys that exceed every expectation. Your dream trip, perfectly executed.</p>
+      <div class="why-feats">
+        <div class="wf"><div class="wf-ico ico-b">💎</div><div class="wf-ttl">Luxury Stays</div><div class="wf-dsc">Curated 5-star hotels and unique properties in every destination.</div></div>
+        <div class="wf"><div class="wf-ico ico-o">💰</div><div class="wf-ttl">Best Prices</div><div class="wf-dsc">Price-match guarantee with no hidden fees — ever.</div></div>
+        <div class="wf"><div class="wf-ico ico-g">🛡</div><div class="wf-ttl">Safe Travel</div><div class="wf-dsc">Comprehensive travel insurance and 24/7 emergency support.</div></div>
+        <div class="wf"><div class="wf-ico ico-b">🧭</div><div class="wf-ttl">Expert Guides</div><div class="wf-dsc">Local experts with deep knowledge of every destination.</div></div>
+        <div class="wf"><div class="wf-ico ico-o">📱</div><div class="wf-ttl">24/7 Support</div><div class="wf-dsc">Round-the-clock assistance wherever in the world you are.</div></div>
+        <div class="wf"><div class="wf-ico ico-g">✈</div><div class="wf-ttl">Flexible Plans</div><div class="wf-dsc">Easy rebooking and customizable itineraries for every trip.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ GALLERY ══════════════════ -->
+<section id="gallery" style="background:var(--ink)" aria-labelledby="gal-h">
+  <div class="sh c rv">
+    <div class="stag">Travel Gallery</div>
+    <h2 class="stitle" id="gal-h">Moments <em>Worth Living</em></h2>
+  </div>
+  <div class="gal-grid rv">
+    <div class="gi"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85" alt="Swiss Alps" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Swiss Alps</div></div></div>
+    <div class="gi"><img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=600&q=85" alt="Bali" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Bali</div></div></div>
+    <div class="gi"><img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600&q=85" alt="Rio de Janeiro" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Rio de Janeiro</div></div></div>
+    <div class="gi"><img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=85" alt="Morocco" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Morocco</div></div></div>
+    <div class="gi"><img src="https://images.unsplash.com/photo-1499678329028-101435549a4e?w=900&q=85" alt="Santorini" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Santorini</div></div></div>
+    <div class="gi"><img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=600&q=85" alt="Singapore" loading="lazy"><div class="gi-ov"><div class="gi-loc">📍 Singapore</div></div></div>
+  </div>
+</section>
+
+<!-- ══════════════════ STATS ══════════════════ -->
+<section class="stats-sec" aria-label="Company statistics">
+  <div class="stats-grid">
+    <div class="si rv">
+      <div class="si-num"><span id="sc1">0</span>K+</div>
+      <div class="si-lbl">Happy Travelers</div>
+      <div class="si-line"></div>
+    </div>
+    <div class="si rv d1">
+      <div class="si-num"><span id="sc2">0</span>+</div>
+      <div class="si-lbl">Destinations</div>
+      <div class="si-line"></div>
+    </div>
+    <div class="si rv d2">
+      <div class="si-num"><span id="sc3">0</span>K+</div>
+      <div class="si-lbl">Tours Completed</div>
+      <div class="si-line"></div>
+    </div>
+    <div class="si rv d3">
+      <div class="si-num"><span id="sc4">0</span>★</div>
+      <div class="si-lbl">Average Rating</div>
+      <div class="si-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ TESTIMONIALS ══════════════════ -->
+<section class="testi-sec" id="testimonials" aria-labelledby="testi-h">
+  <div class="sh c rv">
+    <div class="stag">Traveler Stories</div>
+    <h2 class="stitle" id="testi-h">What Our <em>Explorers Say</em></h2>
+    <p class="sdesc">Over 12,400 verified reviews. Here's what real travelers say about TravelNova.</p>
+  </div>
+  <div class="testi-grid">
+
+    <div class="tc rv">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-text">Absolutely breathtaking! TravelNova turned our honeymoon into the most magical experience. Every detail was perfectly curated — from the overwater villa to the sunset dinners.</p>
+      <div class="tc-auth">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Mitchell" class="tc-av" loading="lazy">
+        <div>
+          <div class="tc-name">Sarah &amp; James Mitchell</div>
+          <div class="tc-trip">Maldives Honeymoon Package</div>
+          <div class="tc-ver">✔ Verified Traveler</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tc rv d1">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-text">Our family trip to Europe was seamless. The kids loved every moment, and we felt completely taken care of. TravelNova's guides made history come alive for our children.</p>
+      <div class="tc-auth">
+        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Okafor" class="tc-av" loading="lazy">
+        <div>
+          <div class="tc-name">David Okafor</div>
+          <div class="tc-trip">Family Grand Tour Europe</div>
+          <div class="tc-ver">✔ Verified Traveler</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tc rv d2">
+      <div class="tc-stars">★★★★★</div>
+      <p class="tc-text">I've traveled with many agencies, but TravelNova is in a league of its own. The Bali retreat was pure bliss — spiritual, beautiful, and flawlessly organized. Already booked my next trip!</p>
+      <div class="tc-auth">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Priya Nair" class="tc-av" loading="lazy">
+        <div>
+          <div class="tc-name">Priya Nair</div>
+          <div class="tc-trip">Bali Explorer Retreat</div>
+          <div class="tc-ver">✔ Verified Traveler</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════ CTA BANNER ══════════════════ -->
+<section class="cta-sec" aria-label="Call to action">
+  <div class="cta-tag">✦ Limited Time Offer</div>
+  <h2 class="cta-h2 rv">Ready to <em>Start Your Journey?</em></h2>
+  <p class="cta-p rv">Book before June 30 and save up to 20% on all luxury packages. Over 250,000 travelers have trusted us — it's your turn.</p>
+  <div class="cta-btns rv">
+    <button class="btn btn-sky  btn-xl" onclick="openBookModal()">Book Now ✦</button>
+    <a href="#contact-sec" class="btn btn-gold btn-xl">Get Free Quote</a>
+    <a href="tel:+18005556682" class="btn btn-ghost btn-xl">📞 Call Us Free</a>
+  </div>
+  <p class="cta-note rv">No commitment required · Free cancellation up to 30 days · Instant confirmation</p>
+</section>
+
+<!-- ══════════════════ FAQ ══════════════════ -->
+<section class="faq-sec" id="faq" aria-labelledby="faq-h">
+  <div class="sh c rv">
+    <div class="stag">FAQ</div>
+    <h2 class="stitle" id="faq-h">Common <em>Questions</em></h2>
+  </div>
+  <div class="faq-list">
+    <div class="fi open rv">
+      <button class="fq" onclick="toggleFAQ(this)" aria-expanded="true">
+        How do I book a travel package?
+        <div class="fq-ico" aria-hidden="true">+</div>
+      </button>
+      <div class="fa-wrap"><div class="fa-in">Simply choose your desired package, click "Book Now," fill in your details, and our team will reach out within 24 hours. You can also use the contact form below or call us for a personalised itinerary.</div></div>
+    </div>
+    <div class="fi rv">
+      <button class="fq" onclick="toggleFAQ(this)" aria-expanded="false">
+        What's included in the package price?
+        <div class="fq-ico" aria-hidden="true">+</div>
+      </button>
+      <div class="fa-wrap"><div class="fa-in">Each package clearly lists inclusions, but generally covers accommodation, specified meals, guided tours, airport transfers, and travel insurance. Flights can be added as an optional extra.</div></div>
+    </div>
+    <div class="fi rv">
+      <button class="fq" onclick="toggleFAQ(this)" aria-expanded="false">
+        Can I customise my travel itinerary?
+        <div class="fq-ico" aria-hidden="true">+</div>
+      </button>
+      <div class="fa-wrap"><div class="fa-in">Absolutely! All our packages are fully customisable. Tell us your preferences, interests, dietary requirements, and budget — our experts will craft a personalised experience just for you.</div></div>
+    </div>
+    <div class="fi rv">
+      <button class="fq" onclick="toggleFAQ(this)" aria-expanded="false">
+        What is the cancellation policy?
+        <div class="fq-ico" aria-hidden="true">+</div>
+      </button>
+      <div class="fa-wrap"><div class="fa-in">Free cancellation up to 30 days before departure. Cancellations within 30–15 days receive a 50% refund; within 15 days, no refund applies. We strongly recommend optional travel insurance for full coverage.</div></div>
+    </div>
+    <div class="fi rv">
+      <button class="fq" onclick="toggleFAQ(this)" aria-expanded="false">
+        Do you offer group discounts?
+        <div class="fq-ico" aria-hidden="true">+</div>
+      </button>
+      <div class="fa-wrap"><div class="fa-in">Yes! Groups of 8+ travelers receive automatic discounts from 10–25% depending on package and destination. Contact us for a custom group quote.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CONTACT ══════════════════ -->
+<section class="contact-sec" id="contact-sec" aria-labelledby="contact-h">
+  <div class="contact-grid">
+    <div class="rv-l">
+      <div class="stag">Get In Touch</div>
+      <h2 class="stitle" id="contact-h">Plan Your <em>Dream Trip</em></h2>
+      <p class="sdesc" style="margin-bottom:32px">Tell us where you want to go and we'll craft your perfect itinerary — completely free. Our travel experts respond within 2 hours.</p>
+      <div class="cc"><div class="cc-ico">📞</div><div class="cc-txt"><strong>Call Us Free</strong><span>+1 (800) 555-NOVA · 24/7 available</span></div></div>
+      <div class="cc"><div class="cc-ico">✉</div><div class="cc-txt"><strong>Email Us</strong><span>hello@travelnova.com · Reply within 2 hrs</span></div></div>
+      <div class="cc"><div class="cc-ico">💬</div><div class="cc-txt"><strong>Live Chat</strong><span>Chat with a travel expert instantly</span></div></div>
+      <div class="cc"><div class="cc-ico">📍</div><div class="cc-txt"><strong>Visit Us</strong><span>12 Ocean Blvd, Suite 500, Miami FL 33101</span></div></div>
+    </div>
+    <div class="rv-r">
+      <div class="cf">
+        <form id="cform" novalidate>
+          <div class="form-row">
+            <div class="fg"><label for="fn">First Name</label><input type="text" id="fn" placeholder="John" required></div>
+            <div class="fg"><label for="ln">Last Name</label><input type="text" id="ln" placeholder="Doe" required></div>
+          </div>
+          <div class="fg"><label for="em">Email Address</label><input type="email" id="em" placeholder="john@example.com" required></div>
+          <div class="fg">
+            <label for="dest">Destination Interest</label>
+            <select id="dest">
+              <option value="">Select a destination…</option>
+              <option>Maldives</option><option>Paris, France</option>
+              <option>Bali, Indonesia</option><option>Santorini, Greece</option>
+              <option>Switzerland</option><option>Dubai, UAE</option>
+              <option>Other / Custom</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="fg">
+              <label for="trv">Travelers</label>
+              <select id="trv">
+                <option>Solo (1)</option><option>Couple (2)</option>
+                <option>Small Group (3–5)</option><option>Family (4–6)</option>
+                <option>Large Group (7+)</option>
+              </select>
+            </div>
+            <div class="fg">
+              <label for="bud">Budget / Person</label>
+              <select id="bud">
+                <option>Under $1,000</option><option>$1,000 – $2,500</option>
+                <option>$2,500 – $5,000</option><option>$5,000+</option>
+              </select>
+            </div>
+          </div>
+          <div class="fg"><label for="msg">Tell Us More</label><textarea id="msg" placeholder="Preferred travel dates, special requests, activities you enjoy…"></textarea></div>
+          <button type="submit" class="btn btn-sky btn-lg f-sub">Get My Free Quote ✦</button>
+        </form>
+        <div class="f-ok" id="fok">
+          <div class="f-ok-ico">🎉</div>
+          <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;margin-bottom:8px">Request Received!</h3>
+          <p style="color:var(--fog);font-size:.95rem">Our travel expert will contact you within 2 hours with your personalised itinerary. Check your inbox!</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ NEWSLETTER ══════════════════ -->
+<section class="nl-sec" aria-label="Newsletter signup">
+  <div class="stag" style="justify-content:center;margin-bottom:14px">Stay Connected</div>
+  <h2 class="stitle rv" style="text-align:center;color:#fff">Get Exclusive <em>Travel Deals</em></h2>
+  <p class="sdesc rv" style="text-align:center;color:rgba(255,255,255,.65);margin:0 auto 34px">Subscribe to our newsletter and be the first to discover secret destinations, limited-time offers, and insider travel tips.</p>
+  <div class="nl-form rv">
+    <input type="email" class="nl-inp" placeholder="Enter your email address..." aria-label="Email address">
+    <button class="btn btn-fire btn-lg">Subscribe ✦</button>
+  </div>
+  <p class="nl-note rv">No spam, ever. Unsubscribe at any time.</p>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer aria-label="Footer">
+  <div class="ft-grid">
+    <div>
+      <a href="#" class="ft-logo"><div class="ft-logo-gem">✈</div>TravelNova</a>
+      <p class="ft-desc">Crafting extraordinary travel experiences across the world's most breathtaking destinations since 2012. Your journey begins with us.</p>
+      <div class="socials">
+        <a class="soc" href="#" aria-label="Instagram">📸</a>
+        <a class="soc" href="#" aria-label="Twitter">🐦</a>
+        <a class="soc" href="#" aria-label="Facebook">📘</a>
+        <a class="soc" href="#" aria-label="YouTube">▶</a>
+        <a class="soc" href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+    <div>
+      <div class="ft-ttl">Destinations</div>
+      <ul class="ft-lnks">
+        <li><a href="#">Maldives</a></li>
+        <li><a href="#">Paris, France</a></li>
+        <li><a href="#">Santorini, Greece</a></li>
+        <li><a href="#">Bali, Indonesia</a></li>
+        <li><a href="#">Dubai, UAE</a></li>
+        <li><a href="#">Switzerland</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-ttl">Company</div>
+      <ul class="ft-lnks">
+        <li><a href="#">About TravelNova</a></li>
+        <li><a href="#">Our Team</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press &amp; Media</a></li>
+        <li><a href="#">Partner With Us</a></li>
+        <li><a href="#">Blog &amp; Tips</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-ttl">Contact</div>
+      <div class="ft-contact">
+        <div class="fci"><span class="fci-ico">📍</span><span>12 Ocean Blvd, Suite 500<br>Miami, FL 33101, USA</span></div>
+        <div class="fci"><span class="fci-ico">📞</span><span>+1 (800) 555-NOVA</span></div>
+        <div class="fci"><span class="fci-ico">✉</span><span>hello@travelnova.com</span></div>
+        <div class="fci"><span class="fci-ico">⏰</span><span>24/7 Support Available</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <div class="ft-copy">© 2025 TravelNova. All rights reserved. Made with ✈ for explorers worldwide.</div>
+    <div class="ft-bot-lnks">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to top -->
+<button id="btt" aria-label="Back to top" title="Back to top">✈</button>
+
+<!-- ══════════════════ BOOKING MODAL ══════════════════ -->
+<div class="modal-overlay" id="bookModal" role="dialog" aria-modal="true" aria-labelledby="bookModalTitle">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title" id="bookModalTitle">Book Your Journey ✦</div>
+        <div class="modal-subtitle" id="bookModalSub">Complete your reservation in 3 easy steps</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('bookModal')" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-pkg-badge" id="bookPkgBadge">✈ Select a Package</div>
+      <!-- progress steps -->
+      <div class="modal-steps">
+        <div class="mstep active" id="ms1"></div>
+        <div class="mstep" id="ms2"></div>
+        <div class="mstep" id="ms3"></div>
+      </div>
+
+      <!-- Step 1: Trip Details -->
+      <div class="modal-step-content active" id="bstep1">
+        <div class="modal-step-label">Step 1 of 3 — Trip Details</div>
+        <div class="form-row">
+          <div class="fg"><label for="b-dest">Destination</label>
+            <select id="b-dest">
+              <option value="">Choose destination…</option>
+              <option>Maldives</option><option>Paris, France</option>
+              <option>Bali, Indonesia</option><option>Santorini, Greece</option>
+              <option>Switzerland</option><option>Dubai, UAE</option>
+            </select>
+          </div>
+          <div class="fg"><label for="b-pkg">Package Type</label>
+            <select id="b-pkg">
+              <option value="">Choose package…</option>
+              <option>Explorer Escape – $899/person</option>
+              <option>Luxe Paradise – $2,499/couple</option>
+              <option>Family Grand Tour – $1,799/family</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="fg"><label for="b-date">Departure Date</label>
+            <input type="date" id="b-date" min="">
+          </div>
+          <div class="fg"><label for="b-trv">Travelers</label>
+            <select id="b-trv">
+              <option>1 (Solo)</option><option>2 (Couple)</option>
+              <option>3</option><option>4 (Family)</option>
+              <option>5</option><option>6+</option>
+            </select>
+          </div>
+        </div>
+        <div class="mbtn-row">
+          <button class="btn btn-ghost" onclick="closeModal('bookModal')">Cancel</button>
+          <button class="btn btn-sky" onclick="bookNext(1)">Continue →</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Contact Info -->
+      <div class="modal-step-content" id="bstep2">
+        <div class="modal-step-label">Step 2 of 3 — Your Details</div>
+        <div class="form-row">
+          <div class="fg"><label for="b-fn">First Name</label><input type="text" id="b-fn" placeholder="John"></div>
+          <div class="fg"><label for="b-ln">Last Name</label><input type="text" id="b-ln" placeholder="Doe"></div>
+        </div>
+        <div class="fg"><label for="b-em">Email Address</label><input type="email" id="b-em" placeholder="john@example.com"></div>
+        <div class="fg"><label for="b-ph">Phone Number</label><input type="tel" id="b-ph" placeholder="+1 (555) 000-0000"></div>
+        <div class="fg"><label for="b-req">Special Requests</label>
+          <textarea id="b-req" style="min-height:80px" placeholder="Dietary requirements, accessibility needs, anniversary surprises…"></textarea>
+        </div>
+        <div class="mbtn-row">
+          <button class="btn btn-ghost" onclick="bookBack(2)">← Back</button>
+          <button class="btn btn-sky" onclick="bookNext(2)">Continue →</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Review & Confirm -->
+      <div class="modal-step-content" id="bstep3">
+        <div class="modal-step-label">Step 3 of 3 — Review & Confirm</div>
+        <div class="pt-result" id="bookSummary" style="margin-bottom:18px"></div>
+        <div class="fg" style="margin-bottom:4px">
+          <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:.84rem;font-weight:400;text-transform:none;color:var(--fog)">
+            <input type="checkbox" id="b-terms" style="width:16px;height:16px;accent-color:var(--azure)">
+            I agree to the <a href="#" style="color:var(--azure)">Terms & Conditions</a> and <a href="#" style="color:var(--azure)">Privacy Policy</a>
+          </label>
+        </div>
+        <div class="mbtn-row">
+          <button class="btn btn-ghost" onclick="bookBack(3)">← Back</button>
+          <button class="btn btn-sky" onclick="bookConfirm()" id="bookConfirmBtn">Confirm Booking ✦</button>
+        </div>
+      </div>
+
+      <!-- Success State -->
+      <div class="modal-step-content" id="bstepSuccess">
+        <div class="book-success">
+          <span class="book-success-ico">🎉</span>
+          <h3>Booking Confirmed!</h3>
+          <p>Thank you! Your travel request has been received. Our expert will contact you within 2 hours with confirmation and itinerary details.</p>
+          <div class="mbtn-row" style="justify-content:center;margin-top:24px">
+            <button class="btn btn-sky" onclick="closeModal('bookModal')">Done ✦</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════ PLAN TRIP MODAL ══════════════════ -->
+<div class="modal-overlay" id="planModal" role="dialog" aria-modal="true" aria-labelledby="planModalTitle">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div>
+        <div class="modal-title" id="planModalTitle">Plan Your Trip 🗺</div>
+        <div class="modal-subtitle">Tell us your preferences and we'll craft your itinerary</div>
+      </div>
+      <button class="modal-close" onclick="closeModal('planModal')" aria-label="Close">✕</button>
+    </div>
+    <div class="modal-body">
+      <!-- Step 1: Choose Destination & Preferences -->
+      <div id="planStep1">
+        <div class="modal-step-label">Choose Your Destination</div>
+        <div class="pt-grid" id="planDestGrid">
+          <div class="pt-dest-card" data-dest="Maldives" onclick="selectDest(this)">
+            <div class="pt-dc-ico">🏝</div>
+            <div class="pt-dc-name">Maldives</div>
+            <div class="pt-dc-sub">Indian Ocean</div>
+          </div>
+          <div class="pt-dest-card" data-dest="Paris" onclick="selectDest(this)">
+            <div class="pt-dc-ico">🗼</div>
+            <div class="pt-dc-name">Paris</div>
+            <div class="pt-dc-sub">France, Europe</div>
+          </div>
+          <div class="pt-dest-card" data-dest="Bali" onclick="selectDest(this)">
+            <div class="pt-dc-ico">🌿</div>
+            <div class="pt-dc-name">Bali</div>
+            <div class="pt-dc-sub">Indonesia, Asia</div>
+          </div>
+          <div class="pt-dest-card" data-dest="Santorini" onclick="selectDest(this)">
+            <div class="pt-dc-ico">🌅</div>
+            <div class="pt-dc-name">Santorini</div>
+            <div class="pt-dc-sub">Greece, Europe</div>
+          </div>
+          <div class="pt-dest-card" data-dest="Switzerland" onclick="selectDest(this)">
+            <div class="pt-dc-ico">🏔</div>
+            <div class="pt-dc-name">Switzerland</div>
+            <div class="pt-dc-sub">Alps, Europe</div>
+          </div>
+          <div class="pt-dest-card" data-dest="Dubai" onclick="selectDest(this)">
+            <div class="pt-dc-ico">✨</div>
+            <div class="pt-dc-name">Dubai</div>
+            <div class="pt-dc-sub">UAE, Middle East</div>
+          </div>
+        </div>
+        <div class="form-row" style="margin-top:16px">
+          <div class="fg"><label for="p-dur">Trip Duration</label>
+            <select id="p-dur">
+              <option>5 days</option><option>7 days</option>
+              <option>10 days</option><option>14 days</option>
+            </select>
+          </div>
+          <div class="fg"><label for="p-style">Travel Style</label>
+            <select id="p-style">
+              <option>Luxury & Relaxation</option>
+              <option>Adventure & Exploration</option>
+              <option>Cultural & Sightseeing</option>
+              <option>Romantic Getaway</option>
+              <option>Family Fun</option>
+            </select>
+          </div>
+        </div>
+        <div class="mbtn-row">
+          <button class="btn btn-ghost" onclick="closeModal('planModal')">Cancel</button>
+          <button class="btn btn-sky" id="planGenBtn" onclick="generatePlan()">Generate My Itinerary ✦</button>
+        </div>
+      </div>
+
+      <!-- Loading -->
+      <div id="planLoading" style="display:none">
+        <div class="pt-loading">
+          <div class="pt-spinner"></div>
+          <p id="planLoadTxt">Crafting your perfect itinerary…</p>
+        </div>
+      </div>
+
+      <!-- Result -->
+      <div id="planResult" style="display:none">
+        <div class="modal-step-label" id="planResultLabel">Your Personalised Itinerary</div>
+        <div class="pt-result" id="planItinerary"></div>
+        <div class="mbtn-row" style="margin-top:18px">
+          <button class="btn btn-ghost" onclick="resetPlan()">← New Plan</button>
+          <button class="btn btn-sky" onclick="bookFromPlan()">Book This Trip ✦</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
